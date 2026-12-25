@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 860" font-family="Segoe UI,Arial,sans-serif">
+<rect width="1240" height="860" fill="#fff"/>
+<rect x="20" y="180" width="830" height="650" rx="14" fill="#eef4fb" stroke="#b9cfe8"/><text x="36" y="206" font-size="17" font-weight="600" fill="#1f4e7a">Siège</text>
+<rect x="880" y="180" width="340" height="460" rx="14" fill="#fdf3e7" stroke="#ecc998"/><text x="1200" y="206" text-anchor="end" font-size="17" font-weight="600" fill="#8a4f0b">Succursale</text>
+<rect x="480" y="30" width="740" height="110" rx="14" fill="#f3f3f3" stroke="#ccc"/><text x="496" y="54" font-size="17" font-weight="600" fill="#444">Internet (simulé)</text>
+<line x1="468" y1="543" x2="351" y2="680" stroke="#6b7a89" stroke-width="2"/>
+<line x1="468" y1="543" x2="460" y2="682" stroke="#6b7a89" stroke-width="2"/>
+<line x1="460" y1="682" x2="458" y2="799" stroke="#6b7a89" stroke-width="2"/>
+<line x1="743" y1="540" x2="788" y2="675" stroke="#6b7a89" stroke-width="2"/>
+<line x1="743" y1="540" x2="714" y2="679" stroke="#6b7a89" stroke-width="2"/>
+<line x1="983" y1="414" x2="982" y2="548" stroke="#6b7a89" stroke-width="2"/>
+<line x1="983" y1="414" x2="1141" y2="537" stroke="#6b7a89" stroke-width="2"/>
+<line x1="469" y1="411" x2="184" y2="310" stroke="#6b7a89" stroke-width="2"/>
+<line x1="469" y1="411" x2="179" y2="418" stroke="#6b7a89" stroke-width="2"/>
+<line x1="469" y1="411" x2="183" y2="515" stroke="#6b7a89" stroke-width="2"/>
+<line x1="607" y1="76" x2="604" y2="243" stroke="#6b7a89" stroke-width="2"/>
+<line x1="607" y1="76" x2="974" y2="82" stroke="#6b7a89" stroke-width="2"/>
+<line x1="604" y1="243" x2="982" y2="248" stroke="#c0392b" stroke-width="2"/>
+<line x1="604" y1="243" x2="469" y2="411" stroke="#6b7a89" stroke-width="2"/>
+<line x1="604" y1="243" x2="739" y2="411" stroke="#6b7a89" stroke-width="2"/>
+<line x1="469" y1="404" x2="739" y2="404" stroke="#6b7a89" stroke-width="2"/>
+<line x1="469" y1="418" x2="739" y2="418" stroke="#6b7a89" stroke-width="2"/>
+<line x1="468" y1="543" x2="469" y2="411" stroke="#6b7a89" stroke-width="2"/>
+<line x1="468" y1="543" x2="739" y2="411" stroke="#6b7a89" stroke-width="2"/>
+<line x1="743" y1="540" x2="469" y2="411" stroke="#6b7a89" stroke-width="2"/>
+<line x1="743" y1="540" x2="739" y2="411" stroke="#6b7a89" stroke-width="2"/>
+<line x1="982" y1="248" x2="983" y2="414" stroke="#6b7a89" stroke-width="2"/>
+<line x1="219" y1="627" x2="469" y2="411" stroke="#6b7a89" stroke-width="2"/>
+<text x="793.125" y="237.67499999999998" text-anchor="middle" font-size="12" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">PPP/CHAP · EIGRP 100</text>
+<text x="793.125" y="263.67499999999995" text-anchor="middle" font-size="12" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">10.0.0.0/30</text>
+<text x="604.375" y="396.45" text-anchor="middle" font-size="12" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">EtherChannel LACP</text>
+<text x="604.375" y="436.45" text-anchor="middle" font-size="12" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">HSRP</text>
+<text x="680.625" y="181.7" text-anchor="middle" font-size="12" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">NAT/PAT · 209.165.200.224/30</text>
+<text x="604.375" y="288.29999999999995" text-anchor="middle" font-size="12" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">OSPF aire 0</text>
+<rect x="710" y="396" width="58" height="30" rx="6" fill="#2e7d5b"/><text x="739" y="416" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">MLS2</text>
+<rect x="714" y="525" width="58" height="30" rx="6" fill="#2e7d5b"/><text x="743" y="545" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">ASW2</text>
+<rect x="954" y="399" width="59" height="30" rx="6" fill="#2e7d5b"/><text x="983" y="419" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">ASW-B</text>
+<rect x="685" y="664" width="58" height="30" rx="6" fill="#6a4c93"/><text x="714" y="684" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">WLC</text>
+<rect x="143" y="295" width="84" height="30" rx="6" fill="#555"/><text x="184" y="315" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">SRV-DHCP</text>
+<rect x="937" y="67" width="75" height="30" rx="6" fill="#555"/><text x="974" y="87" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">SRV-WEB</text>
+<rect x="418" y="667" width="84" height="30" rx="6" fill="#555"/><text x="460" y="687" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">IP Phone</text>
+<rect x="429" y="784" width="58" height="30" rx="6" fill="#555"/><text x="458" y="804" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">PC0</text>
+<rect x="322" y="665" width="58" height="30" rx="6" fill="#555"/><text x="351" y="685" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">PC1</text>
+<rect x="759" y="660" width="58" height="30" rx="6" fill="#555"/><text x="788" y="680" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">PC2</text>
+<rect x="1112" y="522" width="58" height="30" rx="6" fill="#555"/><text x="1141" y="542" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">PC3</text>
+<rect x="953" y="533" width="58" height="30" rx="6" fill="#555"/><text x="982" y="553" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">PC4</text>
+<rect x="439" y="528" width="58" height="30" rx="6" fill="#2e7d5b"/><text x="468" y="548" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">ASW1</text>
+<rect x="48" y="615" width="100" height="30" rx="6" fill="#555"/><text x="98" y="635" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Smartphone</text>
+<rect x="171" y="690" width="67" height="30" rx="6" fill="#555"/><text x="205" y="710" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Laptop</text>
+<rect x="190" y="612" width="58" height="30" rx="6" fill="#6a4c93"/><text x="219" y="632" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">AP</text>
+<rect x="142" y="403" width="75" height="30" rx="6" fill="#555"/><text x="179" y="423" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">SRV-DNS</text>
+<rect x="117" y="500" width="133" height="30" rx="6" fill="#555"/><text x="183" y="520" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">SRV-NTP/SYSLOG</text>
+<rect x="440" y="396" width="58" height="30" rx="6" fill="#2e7d5b"/><text x="469" y="416" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">MLS1</text>
+<rect x="575" y="228" width="58" height="30" rx="6" fill="#1f4e7a"/><text x="604" y="248" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">R1</text>
+<rect x="953" y="233" width="58" height="30" rx="6" fill="#1f4e7a"/><text x="982" y="253" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">R2</text>
+<rect x="577" y="61" width="59" height="30" rx="6" fill="#1f4e7a"/><text x="607" y="81" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">R-ISP</text>
+</svg>

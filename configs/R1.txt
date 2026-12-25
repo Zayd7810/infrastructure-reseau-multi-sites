@@ -1,0 +1,158 @@
+!
+version 15.1
+service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname R1
+!
+!
+!
+enable secret 5 <masque>
+!
+!
+!
+!
+!
+!
+no ip cef
+ipv6 unicast-routing
+!
+no ipv6 cef
+!
+!
+!
+username R2 password 7 <masque>
+username admin privilege 15 secret 5 <masque>
+!
+!
+license udi pid CISCO2911/K9
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip ssh version 2
+no ip domain-lookup
+ip domain-name lab.ccna
+!
+!
+spanning-tree mode pvst
+!
+class-map match-all VOICE
+ match access-group name VOICE-TRAFFIC
+!
+policy-map WAN-QOS
+ class VOICE
+  priority percent 30
+ class class-default
+  fair-queue
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 1.1.1.1 255.255.255.255
+!
+interface GigabitEthernet0/0
+ description Vers R-ISP
+ ip address 209.165.200.225 255.255.255.252
+ ip nat outside
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/1
+ description Vers MLS1
+ ip address 10.1.0.1 255.255.255.252
+ ip nat inside
+ duplex auto
+ speed auto
+ ipv6 address 2001:DB8:ACAD:100::1/64
+!
+interface GigabitEthernet0/2
+ description Vers MLS2
+ ip address 10.1.0.5 255.255.255.252
+ ip nat inside
+ duplex auto
+ speed auto
+!
+interface Serial0/3/0
+ description WAN vers R2 (PPP/CHAP)
+ ip address 10.0.0.1 255.255.255.252
+ encapsulation ppp
+ ppp authentication chap
+ ip nat inside
+ service-policy output WAN-QOS
+ ipv6 address 2001:DB8:ACAD:FFFF::1/64
+ clock rate 128000
+!
+interface Serial0/3/1
+ no ip address
+ clock rate 2000000
+ shutdown
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router eigrp 100
+ redistribute ospf 1 metric 1000000 100 255 1 1500 
+ redistribute static metric 1000000 100 255 1 1500 
+ passive-interface GigabitEthernet0/1
+ passive-interface GigabitEthernet0/2
+ network 10.0.0.0 0.0.0.3
+!
+router ospf 1
+ router-id 1.1.1.1
+ log-adjacency-changes
+ redistribute eigrp 100 subnets 
+ passive-interface GigabitEthernet0/0
+ network 10.1.0.0 0.0.0.3 area 0
+ network 10.1.0.4 0.0.0.3 area 0
+ default-information originate
+!
+ip nat inside source list 1 interface GigabitEthernet0/0 overload
+ip classless
+ip route 0.0.0.0 0.0.0.0 209.165.200.226 
+!
+ip flow-export version 9
+!
+ipv6 route 2001:DB8:ACAD:10::/64 2001:DB8:ACAD:100::2
+ipv6 route 2001:DB8:ACAD:40::/64 2001:DB8:ACAD:FFFF::2
+!
+access-list 1 permit 10.0.0.0 0.255.255.255
+ip access-list extended VOICE-TRAFFIC
+ permit ip 10.1.20.0 0.0.0.255 any
+ip access-list standard MGMT-SSH
+ permit 10.1.99.0 0.0.0.255
+!
+banner motd #Acces reserve - Lab portfolio#
+!
+!
+!
+snmp-server community <masque> RO
+!
+logging 10.1.30.12
+line con 0
+ logging synchronous
+ login local
+!
+line aux 0
+!
+line vty 0 4
+ access-class MGMT-SSH in
+ exec-timeout 5 0
+ login local
+ transport input ssh
+!
+!
+ntp server 10.1.30.12
+!
+end
